@@ -1,1 +1,2 @@
 - `2026-11-28T10:11:26Z`: Reviewed FastAPI rate limiting middleware
+- `2026-11-28T12:04:55Z`: Reviewed SQLite WAL mode concurrency tricks
