@@ -1,3 +1,4 @@
 - `2026-11-28T10:11:26Z`: Reviewed FastAPI rate limiting middleware
 - `2026-11-28T12:04:55Z`: Reviewed SQLite WAL mode concurrency tricks
 - `2026-11-28T10:03:39Z`: Reviewed Python async HTTP client patterns
+- `2026-11-29T22:23:50Z`: Reviewed Webhook signature verification best practices
