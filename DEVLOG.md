@@ -5,3 +5,4 @@
 - `2026-11-29T18:36:48Z`: Reviewed Linux VPS systemd service hardening
 - `2026-11-30T11:28:18Z`: Reviewed Python async HTTP client patterns
 - `2026-12-01T10:41:12Z`: Reviewed JSON flat-file atomic write locking in Python
+- `2026-12-02T12:25:54Z`: Reviewed Bash log rotation and cleanup automation
