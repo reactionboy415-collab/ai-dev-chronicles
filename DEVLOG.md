@@ -7,3 +7,4 @@
 - `2026-12-01T10:41:12Z`: Reviewed JSON flat-file atomic write locking in Python
 - `2026-12-02T12:25:54Z`: Reviewed Bash log rotation and cleanup automation
 - `2026-12-02T13:52:25Z`: Reviewed Nginx reverse proxy caching headers
+- `2026-12-02T12:44:00Z`: Reviewed SQLite WAL mode concurrency tricks
