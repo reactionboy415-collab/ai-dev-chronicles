@@ -9,3 +9,4 @@
 - `2026-12-02T13:52:25Z`: Reviewed Nginx reverse proxy caching headers
 - `2026-12-02T12:44:00Z`: Reviewed SQLite WAL mode concurrency tricks
 - `2026-12-02T16:46:56Z`: Reviewed Webhook signature verification best practices
+- `2026-12-03T16:56:24Z`: Reviewed Nginx reverse proxy caching headers
