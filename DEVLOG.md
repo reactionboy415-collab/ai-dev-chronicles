@@ -12,3 +12,4 @@
 - `2026-12-03T16:56:24Z`: Reviewed Nginx reverse proxy caching headers
 - `2026-12-04T12:36:00Z`: Reviewed Bash log rotation and cleanup automation
 - `2026-12-05T17:48:06Z`: Reviewed Docker multi-stage build optimization
+- `2026-12-05T16:20:20Z`: Reviewed FFmpeg audio normalization filter chains
