@@ -15,3 +15,4 @@
 - `2026-12-05T16:20:20Z`: Reviewed FFmpeg audio normalization filter chains
 - `2026-12-06T11:03:02Z`: Reviewed Nginx reverse proxy caching headers
 - `2026-12-06T10:59:26Z`: Reviewed Python async HTTP client patterns
+- `2026-12-06T15:21:53Z`: Reviewed Linux VPS systemd service hardening
