@@ -18,3 +18,4 @@
 - `2026-12-06T15:21:53Z`: Reviewed Linux VPS systemd service hardening
 - `2026-12-06T12:48:39Z`: Reviewed FastAPI rate limiting middleware
 - `2026-12-07T16:50:15Z`: Reviewed Webhook signature verification best practices
+- `2026-12-07T21:59:51Z`: Reviewed Nginx reverse proxy caching headers
