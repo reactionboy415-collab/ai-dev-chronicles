@@ -17,3 +17,4 @@
 - `2026-12-06T10:59:26Z`: Reviewed Python async HTTP client patterns
 - `2026-12-06T15:21:53Z`: Reviewed Linux VPS systemd service hardening
 - `2026-12-06T12:48:39Z`: Reviewed FastAPI rate limiting middleware
+- `2026-12-07T16:50:15Z`: Reviewed Webhook signature verification best practices
