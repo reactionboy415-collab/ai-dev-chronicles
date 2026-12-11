@@ -27,3 +27,4 @@
 - `2026-12-10T19:13:57Z`: Reviewed FFmpeg audio normalization filter chains
 - `2026-12-10T18:55:29Z`: Reviewed Python async HTTP client patterns
 - `2026-12-10T21:31:51Z`: Reviewed Webhook signature verification best practices
+- `2026-12-11T18:29:02Z`: Reviewed FastAPI rate limiting middleware
