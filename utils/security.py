@@ -1,9 +1,11 @@
 import hmac
 import hashlib
 
-def verify_signature(payload: bytes, signature: str, secret: str) -> bool:
-    """Verifies HMAC-SHA256 signature with constant-time comparison."""
-    mac = hmac.new(secret.encode('utf-8'), msg=payload, digestmod=hashlib.sha256)
-    expected = mac.hexdigest()
-    # Use compare_digest to prevent timing attacks
-    return hmac.compare_digest(expected, signature)
+def verify_webhook_signature(payload: bytes, signature: str, secret: str) -> bool:
+    """Validates signatures using constant-time comparison to prevent timing attacks."""
+    mac = hmac.new(
+        secret.encode('utf-8'),
+        msg=payload,
+        digestmod=hashlib.sha256
+    )
+    return hmac.compare_digest(mac.hexdigest(), signature)
