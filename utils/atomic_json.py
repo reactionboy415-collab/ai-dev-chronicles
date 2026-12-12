@@ -1,15 +1,11 @@
-import json, fcntl, os
-from contextlib import contextmanager
+import json, os, fcntl, tempfile
 
-@contextmanager
-def atomic_json_write(path, data):
+def atomic_write_json(path, data):
+    """Writes JSON atomically using fcntl and temp files."""
     with open(path, 'a+') as f:
         fcntl.flock(f, fcntl.LOCK_EX)
-        try:
-            f.seek(0)
-            f.truncate()
-            json.dump(data, f, indent=2)
-            f.flush()
-            os.fsync(f.fileno())
-        finally:
-            fcntl.flock(f, fcntl.LOCK_UN)
+        with tempfile.NamedTemporaryFile('w', dir=os.path.dirname(path), delete=False) as tf:
+            json.dump(data, tf, indent=2)
+            temp_path = tf.name
+        os.replace(temp_path, path)
+        fcntl.flock(f, fcntl.LOCK_UN)
