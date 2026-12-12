@@ -1,14 +1,14 @@
-### Recommended Hardening Directives
-Applying these flags to your `[Service]` block significantly reduces the blast radius of a compromised process:
+### Systemd Hardening Checklist
+Add these security headers to the `[Service]` section:
 
 ```ini
-ProtectSystem=full
+NoNewPrivileges=true
+ProtectSystem=strict
 ProtectHome=true
 PrivateTmp=true
-NoNewPrivileges=true
-RestrictRealtime=true
-CapabilityBoundingSet=
-DevicePolicy=closed
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
 MemoryDenyWriteExecute=true
-LockPersonality=true
 ```
